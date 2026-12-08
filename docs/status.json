@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:59",
+ "updated": "2026-12-09T03:56",
  "timezone": "Asia/Dhaka",
  "city": "চট্টগ্রাম",
  "level": 0,
@@ -13,7 +13,7 @@
    "r24": 0.0,
    "r24_worst": 0.0,
    "peak": null,
-   "tide_at_peak": true
+   "tide_at_peak": false
   },
   {
    "name": "চকবাজার",
@@ -23,7 +23,7 @@
    "r24": 0.0,
    "r24_worst": 0.0,
    "peak": null,
-   "tide_at_peak": true
+   "tide_at_peak": false
   },
   {
    "name": "বাকলিয়া",
@@ -33,7 +33,7 @@
    "r24": 0.0,
    "r24_worst": 0.0,
    "peak": null,
-   "tide_at_peak": true
+   "tide_at_peak": false
   },
   {
    "name": "আগ্রাবাদ",
@@ -43,7 +43,7 @@
    "r24": 0.0,
    "r24_worst": 0.0,
    "peak": null,
-   "tide_at_peak": true
+   "tide_at_peak": false
   },
   {
    "name": "হালিশহর",
@@ -53,7 +53,7 @@
    "r24": 0.0,
    "r24_worst": 0.0,
    "peak": null,
-   "tide_at_peak": true
+   "tide_at_peak": false
   },
   {
    "name": "পতেঙ্গা",
@@ -63,7 +63,7 @@
    "r24": 0.0,
    "r24_worst": 0.0,
    "peak": null,
-   "tide_at_peak": true
+   "tide_at_peak": false
   }
  ],
  "tides": [
@@ -75,18 +75,6 @@
   "2026-12-11T13:00"
  ],
  "hourly": [
-  {
-   "t": "2026-12-09T00:00",
-   "mm": 0.0
-  },
-  {
-   "t": "2026-12-09T01:00",
-   "mm": 0.0
-  },
-  {
-   "t": "2026-12-09T02:00",
-   "mm": 0.0
-  },
   {
    "t": "2026-12-09T03:00",
    "mm": 0.0
@@ -265,6 +253,18 @@
   },
   {
    "t": "2026-12-10T23:00",
+   "mm": 0.0
+  },
+  {
+   "t": "2026-12-11T00:00",
+   "mm": 0.0
+  },
+  {
+   "t": "2026-12-11T01:00",
+   "mm": 0.0
+  },
+  {
+   "t": "2026-12-11T02:00",
    "mm": 0.0
   }
  ],
