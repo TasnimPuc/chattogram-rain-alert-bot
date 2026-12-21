@@ -2,14 +2,14 @@
 
 **Score 59/100 · grade C**  
 ![health](https://img.shields.io/badge/health-59%2F100-yellow)  
-_2026-12-14T05:09Z · window 90 days · 22 API calls_
+_2026-12-21T04:15Z · window 90 days · 22 API calls_
 
 | Area | Score | |
 |---|---:|---|
 | Activity | 25/25 | `██████████` |
 | Community files | 10/20 | `█████░░░░░` |
 | Issue/PR responsiveness | 10/20 | `█████░░░░░` |
-| CI & dependency updates | 11.9/15 | `████████░░` |
+| CI & dependency updates | 12/15 | `████████░░` |
 | Releases | 0/10 | `░░░░░░░░░░` |
 | Bus factor | 2/10 | `██░░░░░░░░` |
 
@@ -31,7 +31,7 @@ _2026-12-14T05:09Z · window 90 days · 22 API calls_
 | Stars / forks | 0 / 0 |
 | Language · licence | Python · MIT |
 | Days since last push | 0.01 |
-| Commits (90 d / 365 d) | 142 / 142 |
+| Commits (90 d / 365 d) | 199 / 199 |
 | Active authors (90 d / 365 d) | 1 / 1 |
 | Bus factor (50% of commits, 365 d) | 1 |
 | Open issues · stale (>180 d) | 0 · 0 |
@@ -39,7 +39,7 @@ _2026-12-14T05:09Z · window 90 days · 22 API calls_
 | Median days to close issue (180 d) | — |
 | Open PRs · merged (90 d) | 0 · 0 |
 | Median days to merge PR (180 d) | — |
-| Workflows · CI success (last 50 runs) | 5 · 98% |
+| Workflows · CI success (last 50 runs) | 5 · 100% |
 | Dependency bot | — |
 | Releases · last · median gap | 0 · — · — |
 
