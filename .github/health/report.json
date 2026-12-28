@@ -2,7 +2,7 @@
   "metrics": {
     "repo": "TasnimPuc/chattogram-rain-alert-bot",
     "url": "https://github.com/TasnimPuc/chattogram-rain-alert-bot",
-    "generated": "2026-12-21T04:15Z",
+    "generated": "2026-12-28T04:21Z",
     "window_days": 90,
     "description": "Free Bengali Telegram alerts for heavy rain and waterlogging risk in Chattogram \u2014 Open-Meteo multi-model forecast + tide, run every 3 hours by GitHub Actions.",
     "topics": [
@@ -25,10 +25,10 @@
     "stars": 0,
     "forks": 0,
     "created": "2026-11-26T18:20:38Z",
-    "pushed": "2026-12-21T03:54:08Z",
-    "days_since_push": 0.01,
-    "commits_window": 199,
-    "commits_year": 199,
+    "pushed": "2026-12-27T22:03:34Z",
+    "days_since_push": 0.26,
+    "commits_window": 242,
+    "commits_year": 242,
     "commits_capped": false,
     "authors_window": 1,
     "authors_year": 1,
@@ -65,7 +65,7 @@
     "last_release": null,
     "days_since_release": null,
     "median_release_gap_days": null,
-    "api_calls": 22
+    "api_calls": 23
   },
   "health": {
     "score": 59,
